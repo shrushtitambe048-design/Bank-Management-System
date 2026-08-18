@@ -1,0 +1,19 @@
+Canara
+404
+shree
+1224433657 
+Current
+1500
+Bank Name : Canara
+UserId : 404
+UserName : shree
+Account number : 1224433657
+Account type : Current
+Current Balance : 1500.0
+Bank name: Canara
+User Name : shree
+Account Number : 1224433657
+Account Type : Current
+Account Balance : 1500.0
+5000
+Minimum balance is not maintained.
