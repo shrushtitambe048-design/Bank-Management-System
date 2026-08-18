@@ -1,0 +1,19 @@
+SBI
+101
+Akshata
+1234567890
+savings
+5000
+Bank Name : SBI
+UserId : 101
+UserName : Akshata
+Account number : 1234567890
+Account type : savings
+Current Balance : 5000.0
+Bank name: SBI
+User Name : Akshata
+Account Number : 1234567890
+Account Type : savings
+Account Balance : 5000.0
+1000
+Minimum balance is maintained.
