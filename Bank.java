@@ -52,44 +52,4 @@ public class Bank {
         }
         return false;
     }
-
-    static class BankApplication {
-
-        public static void main(String[] args) {
-            Scanner scanner = new Scanner(System.in);
-
-            // Read all user inputs
-            String bankName = scanner.nextLine();
-            int userId = scanner.nextInt();
-            scanner.nextLine(); // consume leftover newline after nextInt
-            String userName = scanner.nextLine();
-            long accountNumber = scanner.nextLong();
-            scanner.nextLine(); // consume leftover newline after nextLong
-            String accountType = scanner.nextLine();
-            double openingBalance = scanner.nextDouble();
-
-            // Create Bank object; bankName is not in constructor so set separately
-            Bank bank = new Bank(userId, userName, accountNumber, accountType, openingBalance);
-            bank.bankName = bankName;
-
-            // Display details
-            bank.displayBankDetails();
-            bank.displayUserDetails();
-            bank.displayAccountDetails();
-
-            // Print full account summary
-            System.out.println(bank.accountSummary());
-
-            // Check and print minimum balance status
-            double minimumBalance = scanner.nextDouble();
-            boolean isMaintained = bank.hasMinimumBalance(minimumBalance);
-            if (isMaintained) {
-                System.out.println("Minimum balance is maintained.");
-            } else {
-                System.out.println("Minimum balance is not maintained.");
-            }
-
-            scanner.close();
-        }
-    }
 }
