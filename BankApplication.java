@@ -16,20 +16,47 @@ public class BankApplication {
         Bank bank = new Bank(userId, userName, accountNumber, accountType, openingBalance);
         bank.bankName = bankName;
 
-        bank.displayBankDetails();
-        bank.displayUserDetails();
-        bank.displayAccountDetails();
+        int choice;
+        do {
+            choice = scanner.nextInt();
 
-        String accountSummary = bank.accountSummary();
-        System.out.println(accountSummary);
+            switch (choice) {
+                case 1:
+                    bank.displayBankDetails();
+                    break;
 
-        double minimumBalance = scanner.nextDouble();
-        boolean isMaintained = bank.hasMinimumBalance(minimumBalance);
-        if (isMaintained) {
-            System.out.println("Minimum balance is maintained.");
-        } else {
-            System.out.println("Minimum balance is not maintained.");
-        }
+                case 2:
+                    bank.displayUserDetails();
+                    break;
+
+                case 3:
+                    bank.displayAccountDetails();
+                    break;
+
+                case 4:
+                    String accountSummary = bank.accountSummary();
+                    System.out.println(accountSummary);
+                    break;
+
+                case 5:
+                    double minimumBalance = scanner.nextDouble();
+                    boolean isMaintained = bank.hasMinimumBalance(minimumBalance);
+                    if (isMaintained) {
+                        System.out.println("Minimum balance is maintained.");
+                    } else {
+                        System.out.println("Minimum balance is not maintained.");
+                    }
+                    break;
+
+                case 6:
+
+                    break;
+
+                default:
+                    System.out.println("Invalid choice.");
+                    break;
+            }
+        } while (choice != 6);
 
         scanner.close();
     }

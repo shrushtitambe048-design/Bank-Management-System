@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class Bank {
     String bankName;
     int userId;
@@ -37,19 +35,40 @@ public class Bank {
 
     // Return a full account summary string
     String accountSummary() {
-        String accountSummary = "Bank name: " + bankName
+        return "Bank name: " + bankName
                 + "\nUser Name : " + userName
                 + "\nAccount Number : " + accountNumber
                 + "\nAccount Type : " + accountType
                 + "\nAccount Balance : " + balance;
-        return accountSummary;
     }
 
     // Check whether current balance meets minimum balance requirement
     boolean hasMinimumBalance(double minimumBalance) {
-        if (balance >= minimumBalance) {
+        return balance >= minimumBalance;
+    }
+
+    // Deposit money into the account
+    boolean deposit(double amount) {
+        if (amount > 0) {
+            balance += amount;
             return true;
+        } else {
+            return false;
         }
-        return false;
+    }
+
+    // Withdraw money from the account
+    boolean withdraw(double amount) {
+        if (amount > 0 && amount <= balance) {
+            balance -= amount;
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    // Check current balance
+    double checkBalance() {
+        return balance;
     }
 }
